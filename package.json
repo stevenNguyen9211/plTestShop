@@ -1,0 +1,20 @@
+{
+  "name": "pltestshop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "E2E (UI) + API automated tests for ShopOnline (shop-sdd), decoupled from the dev repo. Runs against an already-deployed target (GitHub Pages + Supabase Edge Functions) or a local dev server.",
+  "scripts": {
+    "test": "node --env-file=.env.local node_modules/.bin/playwright test",
+    "test:headed": "node --env-file=.env.local node_modules/.bin/playwright test --headed",
+    "test:ui": "node --env-file=.env.local node_modules/.bin/playwright test --ui",
+    "test:file": "node --env-file=.env.local node_modules/.bin/playwright test",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^20.14.0",
+    "typescript": "~5.8.3"
+  }
+}
